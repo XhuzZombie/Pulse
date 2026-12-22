@@ -2,6 +2,15 @@
 
 Notas recuperadas de la documentación del proyecto. Algunas versiones antiguas solo se conservan parcialmente; consulta [el archivo](ARCHIVO.md).
 
+## 0.37.3
+
+Incluye los cambios de la 0.37.2, que se probó localmente.
+
+- **Disrupters** ahora usa un dragón de cristal. Solo ves el aro por el hueco entre la cabeza y la cola. El dragón se mueve a su propio ritmo y deja libres las demás teclas.
+- **Nitidez**. Los textos, iconos y aros se adaptan a la resolución de la pantalla. La interfaz base usa la tipografía Outfit.
+- **Actualizaciones automáticas**. Al abrir Pulse, el juego descarga y verifica las nuevas versiones en segundo plano. El reinicio espera a que estés en el menú, la biblioteca o los ajustes.
+- **Skins**. Se retiran Escenario y Astra Cathedral. Si usabas alguna de ellas, Pulse abre el diseño base. Tus skins importadas se conservan.
+
 ## 0.37.1
 
 - Los Disrupters despliegan un abanico de alas articuladas sobre el aro. La cobertura aumenta con las estrellas y el centro de la tecla queda visible.

@@ -2,19 +2,17 @@
 
 La versión instalada aparece siempre abajo a la izquierda.
 
-En **Ajustes → Versiones** puedes elegir:
+Desde 0.37.2 Pulse consulta GitHub al abrirse. Si encuentra una versión estable más reciente, la descarga, comprueba los archivos y prepara la copia de recuperación en segundo plano. Verás el progreso junto a la versión y los detalles en **Ajustes → Versiones**.
 
-- **Preguntar antes** (inicial): comprueba al abrir el juego y pregunta antes de descargar. Al aceptar, la actualización queda preparada para instalarse al cerrar Pulse.
-- **Automáticamente**: comprueba y descarga al abrir. Instala cuando cierras; nunca interrumpe una partida.
-- **Manualmente**: solo consulta GitHub al pulsar **Buscar actualizaciones**. Puedes descargar y decidir cuándo instalar.
+El juego se reinicia automáticamente al terminar la preparación en el menú, la biblioteca o los ajustes. Si estás jugando o editando un nivel, espera a que vuelvas. Si cierras Pulse durante la preparación, puede terminar la instalación sin volver a abrirse. Sin conexión puedes seguir jugando.
 
-La descarga se puede cancelar. Una descarga completa muestra **Instalar al cerrar** o **Posponer instalación**. Si no hay conexión, puedes seguir jugando. No necesitas una cuenta de GitHub para actualizar.
+Si vienes de la **0.37.1** o de una versión anterior con actualizador, para este salto sigue vigente tu preferencia anterior. Si elegiste preguntar, acepta la descarga. Si elegiste el modo manual, búscala en **Ajustes → Versiones** y selecciona **Instalar al cerrar**. Cierra Pulse para completar la instalación. A partir de la 0.37.3 las siguientes actualizaciones se preparan automáticamente.
 
 ## Qué se conserva
 
 El paquete de actualización solo contiene el programa, sus recursos incluidos y las guías/licencias. No contiene ni reemplaza `data`, tus canciones, niveles, skins personales, ajustes, biblioteca, puntuaciones, grabaciones de VS U, ejercicios guardados del entrenador o `override.cfg`.
 
-Antes de instalar se comprueban el tamaño, SHA-256 y una firma de Pulse. El instalador vuelve a verificar la firma y cada archivo, rechaza rutas ajenas al programa y espera a que el juego termine. Guarda una copia de recuperación en `.pulse-update`, dentro de la instalación. Si una sustitución falla, restaura los archivos anteriores; un cierre inesperado durante la sustitución se recupera al abrir Pulse. Si el primer inicio no llega a cargar el menú, el siguiente intenta recuperar la versión anterior.
+El instalador verifica el tamaño, SHA-256, la firma y cada archivo. Guarda una copia de recuperación en .pulse-update dentro de la instalación. Si la sustitución falla, restaura los archivos anteriores. Si el primer arranque falla, el siguiente intenta recuperar la versión anterior.
 
 Si Windows impide escribir, hay otro Pulse abierto o falta espacio, la actualización no se fuerza. Consulta **Ajustes → Versiones** y vuelve a intentarlo. Mantén el juego en una carpeta donde tu usuario pueda escribir.
 
